@@ -6,6 +6,7 @@ targets = [
     "canoe",
     "gen3auto",
     "parrot",
+    "pineapple",
     "seraph",
     "sun",
     "waipio",
