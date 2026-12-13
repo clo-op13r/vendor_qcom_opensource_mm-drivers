@@ -438,6 +438,7 @@ static int spec_sync_bind_array(struct fence_bind_data *sync_bind_info)
 			pr_err("invalid spec fence, ufd:%d o_b_fd:%d ctx:%lld seqno:%lld\n",
 					user_fds[i], sync_bind_info->out_bind_fd,
 					user_fence->context, user_fence->seqno);
+			dma_fence_put(user_fence);
 			ret = -EINVAL;
 			goto bind_invalid;
 		}
